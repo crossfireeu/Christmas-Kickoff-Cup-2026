@@ -8,6 +8,7 @@ Welcome to the official repository for the **Christmas Kickoff Cup 2026**, an on
 |---|---|
 | Game | Counter-Strike 2 |
 | Organizer | CrossFire EU |
+| Start | 5 December 2026 — 14:00 CET |
 | Teams | 16 |
 | Format | Single Elimination |
 | Match format | All matches BO3 |
