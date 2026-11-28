@@ -33,7 +33,7 @@ The competition begins at 14:00 CET. The Round of 16 is the opening stage of the
 - Teams must join the official FACEIT match room before their scheduled start time.
 - All players must use their registered accounts.
 - FACEIT Anti-Cheat must be active whenever required.
-- Every player in a streamed match must have a working webcam and comply with Section 29.2 of the [Rulebook](RULEBOOK.md).
+- Every player must maintain the required player camera setup throughout the official match and comply with Section 29.2 of the [Rulebook](RULEBOOK.md).
 - Teams must follow administrator instructions and be ready at the published match time.
 
 ## Break Between Maps
