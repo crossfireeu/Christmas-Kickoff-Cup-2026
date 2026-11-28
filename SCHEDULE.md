@@ -1,8 +1,14 @@
 # Christmas Kickoff Cup 2026 — Schedule
 
-This document outlines the tournament structure and match sequence for the CrossFire EU Christmas Kickoff Cup 2026.
+This document outlines the tournament structure and confirmed starting time for the CrossFire EU Christmas Kickoff Cup 2026.
 
-> **Match dates and exact start times have not been specified in the supplied Rulebook.** They will be published here by tournament administration once confirmed. Do not treat a stage listing as a confirmed timeslot.
+## Confirmed Tournament Start
+
+<badge>Confirmed</badge>
+
+**Saturday, 5 December 2026 — 14:00 CET**
+
+The competition begins at 14:00 CET. The Round of 16 is the opening stage of the Single Elimination bracket.
 
 ## Tournament Format
 
@@ -16,14 +22,16 @@ This document outlines the tournament structure and match sequence for the Cross
 
 | Stage | Matches | Teams remaining after stage | Format | Date / Timeslot |
 |---|---:|---:|---|---|
-| Round of 16 | 8 | 8 | BO3 | To be announced |
+| Round of 16 | 8 | 8 | BO3 | **5 December 2026 — starts at 14:00 CET** |
 | Quarterfinals | 4 | 4 | BO3 | To be announced |
 | Semifinals | 2 | 2 | BO3 | To be announced |
 | Grand Final | 1 | 1 champion | BO3 | To be announced |
 
+**Important:** 14:00 CET is the confirmed start of the competition. Individual match assignments and start times after the opening match, as well as the dates and times for later stages, will be published by tournament administration when confirmed. No additional timeslots are implied by this schedule.
+
 ## Matchday Requirements
 
-- Teams must join the official FACEIT match room before the scheduled start time.
+- Teams must join the official FACEIT match room before their scheduled start time.
 - All players must use their registered accounts.
 - FACEIT Anti-Cheat must be active whenever required.
 - Every player in a streamed match must have a working webcam and comply with Section 29.2 of the [Rulebook](RULEBOOK.md).
@@ -35,6 +43,6 @@ The standard break between maps in a BO3 series is **10 minutes**. Tournament ad
 
 ## Updates
 
-Any confirmed dates, start times, match assignments or schedule changes will be published in this file and communicated through official CrossFire EU channels.
+Any confirmed match assignments, additional start times or schedule changes will be published in this file and communicated through official CrossFire EU channels.
 
 For match regulations, consult the [Rulebook](RULEBOOK.md).
