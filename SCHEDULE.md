@@ -4,8 +4,6 @@ This document outlines the tournament structure and confirmed starting time for 
 
 ## Confirmed Tournament Start
 
-<badge>Confirmed</badge>
-
 **Saturday, 5 December 2026 — 14:00 CET**
 
 The competition begins at 14:00 CET. The Round of 16 is the opening stage of the Single Elimination bracket.
