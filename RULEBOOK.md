@@ -1,13 +1,14 @@
 # CROSSFIRE EU — Christmas Kickoff Cup 2026
 
 **Counter-Strike 2 | 16 Teams | Single Elimination | All Matches BO3**  
-**Mandatory webcams on all streamed matches**
+**Mandatory webcams on all streamed matches**  
+**Tournament start: 5 December 2026 at 14:00 CET**
 
-See [Schedule.md](Schedule.md) for match timeslots.
+See [Schedule.md](Schedule.md) for match timeslots and further scheduling updates.
 
 ## 1. Tournament Format
 
-The Christmas Kickoff Cup 2026 is an online Counter-Strike 2 tournament organized by CrossFire EU, featuring 16 participating teams. The tournament uses a Single Elimination bracket: a team is eliminated after losing a match.
+The Christmas Kickoff Cup 2026 is an online Counter-Strike 2 tournament organized by CrossFire EU, featuring 16 participating teams. The competition begins on **5 December 2026 at 14:00 CET**. The tournament uses a Single Elimination bracket: a team is eliminated after losing a match.
 
 - Round of 16: 8 matches, BO3 (16 teams → 8 teams).
 - Quarterfinals: 4 matches, BO3 (8 teams → 4 teams).
