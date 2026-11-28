@@ -52,4 +52,3 @@ Please read the [Rulebook](RULEBOOK.md) before participating. Registration and p
 ---
 
 **CrossFire EU Tournament Administration**  
-**Bring the Heat. Own the Game.**
