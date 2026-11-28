@@ -21,9 +21,9 @@ Welcome to the official repository for the **Christmas Kickoff Cup 2026**, an on
 
 | Placement | Prize |
 |---|---:|
-| 1st | €500 |
+| 1st | €600 |
 | 2nd | €300 |
-| 3rd | €200 |
+| 3rd | €100 |
 | **Total** | **€1,000** |
 
 ## Tournament Structure
