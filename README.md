@@ -1,0 +1,55 @@
+# CrossFire EU — Christmas Kickoff Cup 2026
+
+Welcome to the official repository for the **Christmas Kickoff Cup 2026**, an online Counter-Strike 2 tournament organized by **CrossFire EU**.
+
+## Tournament Overview
+
+| Detail | Information |
+|---|---|
+| Game | Counter-Strike 2 |
+| Organizer | CrossFire EU |
+| Teams | 16 |
+| Format | Single Elimination |
+| Match format | All matches BO3 |
+| Total matches | 15 |
+| Platform | FACEIT |
+| Prize pool | €1,000 |
+| Webcams | Mandatory for all streamed matches |
+
+## Prize Distribution
+
+| Placement | Prize |
+|---|---:|
+| 1st | €500 |
+| 2nd | €300 |
+| 3rd | €200 |
+| **Total** | **€1,000** |
+
+## Tournament Structure
+
+- Round of 16 — 8 BO3 matches
+- Quarterfinals — 4 BO3 matches
+- Semifinals — 2 BO3 matches
+- Grand Final — 1 BO3 match
+
+The event is Single Elimination. A team is eliminated after one match loss. Every series must be played in full as BO3; shortened or pre-arranged results are prohibited.
+
+## Official Documents
+
+- [Rulebook](RULEBOOK.md) — complete tournament regulations, match procedures, competitive integrity, webcam policy, protests and penalties.
+- [Schedule](SCHEDULE.md) — tournament stages and match timeslots.
+
+## Important Requirements
+
+- All official matches are played through the designated FACEIT tournament infrastructure.
+- Players must use their registered FACEIT and associated Steam accounts.
+- FACEIT Anti-Cheat must be used whenever required.
+- Webcams are mandatory for every player in any match streamed by the organizer, a team or a player.
+- Teams must follow the instructions of tournament administration.
+
+Please read the [Rulebook](RULEBOOK.md) before participating. Registration and participation constitute acceptance of the tournament rules.
+
+---
+
+**CrossFire EU Tournament Administration**  
+**Bring the Heat. Own the Game.**
