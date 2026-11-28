@@ -240,5 +240,3 @@ By registering for the Christmas Kickoff Cup 2026, every team and player confirm
 **CROSSFIRE EU TOURNAMENT ADMINISTRATION**  
 Christmas Kickoff Cup 2026 • Counter-Strike 2 Online Tournament  
 16 Teams • Single Elimination • 15 BO3 Matches • Mandatory Webcams on Streamed Matches • €1,000 Prize Pool
-
-**Bring the Heat. Own the Game.**
