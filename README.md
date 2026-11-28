@@ -15,7 +15,7 @@ Welcome to the official repository for the **Christmas Kickoff Cup 2026**, an on
 | Total matches | 15 |
 | Platform | FACEIT |
 | Prize pool | €1,000 |
-| Webcams | Mandatory for all streamed matches |
+| Player cameras | Mandatory throughout every official match; side / rear three-quarter positioning required |
 
 ## Prize Distribution
 
