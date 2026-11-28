@@ -4,7 +4,7 @@
 **Mandatory webcams on all streamed matches**  
 **Tournament start: 5 December 2026 at 14:00 CET**
 
-See [Schedule.md](Schedule.md) for match timeslots and further scheduling updates.
+See [SCHEDULE.md](SCHEDULE.md) for match timeslots and further scheduling updates.
 
 ## 1. Tournament Format
 
