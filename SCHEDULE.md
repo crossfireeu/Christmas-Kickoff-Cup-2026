@@ -1,6 +1,6 @@
 # Christmas Kickoff Cup 2026 — Schedule
 
-This document outlines the tournament structure and confirmed starting time for the CrossFire EU Christmas Kickoff Cup 2026.
+This document outlines the tournament structure and confirmed starting times for the CrossFire EU Christmas Kickoff Cup 2026.
 
 ## Confirmed Tournament Start
 
@@ -22,10 +22,11 @@ The competition begins at 14:00 CET. The Round of 16 is the opening stage of the
 |---|---:|---:|---|---|
 | Round of 16 | 8 | 8 | BO3 | **5 December 2026 — starts at 14:00 CET** |
 | Quarterfinals | 4 | 4 | BO3 | **5 December 2026 — 17:30 CET** |
-| Semifinals | 2 | 2 | BO3 | To be announced |
-| Grand Final | 1 | 1 champion | BO3 | To be announced |
+| Semifinal 1 | 1 | 1 finalist | BO3 | **6 December 2026 — 12:00 CET** |
+| Semifinal 2 | 1 | 1 finalist | BO3 | **6 December 2026 — 15:00 CET** |
+| Grand Final | 1 | 1 champion | BO3 | **6 December 2026 — 18:30 CET** |
 
-**Important:** The Round of 16 begins at 14:00 CET and the Quarterfinals are scheduled for 17:30 CET on 5 December 2026. Individual match assignments and the dates and times for the Semifinals and Grand Final will be published by tournament administration when confirmed.
+**Important:** The Round of 16 begins at 14:00 CET and the Quarterfinals are scheduled for 17:30 CET on 5 December 2026. Both Semifinals and the Grand Final will take place on 6 December 2026, at 12:00 CET, 15:00 CET and 18:30 CET respectively.
 
 ## Matchday Requirements
 
@@ -41,6 +42,6 @@ The standard break between maps in a BO3 series is **10 minutes**. Tournament ad
 
 ## Updates
 
-Any confirmed match assignments, additional start times or schedule changes will be published in this file and communicated through official CrossFire EU channels.
+Any confirmed match assignments or schedule changes will be published in this file and communicated through official CrossFire EU channels.
 
 For match regulations, consult the [Rulebook](RULEBOOK.md).
