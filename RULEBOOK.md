@@ -1,7 +1,7 @@
 # CROSSFIRE EU — Christmas Kickoff Cup 2026
 
 **Counter-Strike 2 | 16 Teams | Single Elimination | All Matches BO3**  
-**Mandatory webcams on all streamed matches**  
+**Mandatory player cameras in all official matches**  
 **Tournament start: 5 December 2026 at 14:00 CET**
 
 See [SCHEDULE.md](SCHEDULE.md) for match timeslots and further scheduling updates.
@@ -16,13 +16,13 @@ The Christmas Kickoff Cup 2026 is an online Counter-Strike 2 tournament organize
 - Grand Final: 1 match, BO3 (2 teams → champion).
 - All matches are played in full BO3 format. No pre-agreed results, shortened series or altered formats are permitted.
 - There are 15 matches in total.
-- Webcams are mandatory for all players in streamed matches (Section 29.2).
+- Player cameras are mandatory for all players throughout every official match (Section 29.2).
 
 The Grand Final winner is crowned Christmas Kickoff Cup 2026 Champion.
 
 ## 2. Match Platform
 
-All official matches must be played through the designated FACEIT tournament infrastructure. Players must use their tournament-registered FACEIT account and the correct associated Steam account, use FACEIT Anti-Cheat whenever required, join the official match room before match time, and follow administrator instructions. Players may not use another player's account. Account sharing, account substitution and unauthorized stand-ins are prohibited. Players must have a working webcam ready for streamed matches.
+All official matches must be played through the designated FACEIT tournament infrastructure. Players must use their tournament-registered FACEIT account and the correct associated Steam account, use FACEIT Anti-Cheat whenever required, join the official match room before match time, and follow administrator instructions. Players may not use another player's account. Account sharing, account substitution and unauthorized stand-ins are prohibited. Players must have a compliant player camera setup ready for every official match.
 
 ## 3. Map Veto
 
@@ -200,22 +200,31 @@ Payments will be processed after the tournament and after pending disciplinary/p
 
 The organizer reserves the right to broadcast official matches. Players and teams may stream their own matches unless instructed otherwise; all streamed matches are subject to Section 29.2. A broadcast delay may be required to prevent stream sniping. Players and teams must not use broadcasts to obtain competitive information. Administration may require a stream to stop or be modified if it creates an integrity issue.
 
-### 29.2 Mandatory Webcams on Streamed Matches
+### 29.2 Mandatory Player Camera Requirements
 
-Webcams are mandatory for every player in any match broadcast by the organizer or streamed by a team/player. Each player must:
-- Keep a working webcam on from the start until the match ends.
-- Keep face and hands clearly visible at all times, including pauses.
-- Use a stable, well-lit camera position that does not hide hands, keyboard or mouse.
-- Not use virtual backgrounds, filters, blur effects, pre-recorded video or software that alters/fakes the webcam image.
-- Not leave the camera view, cover the camera or disable the webcam during a match without administrator approval.
-- Make the webcam feed available to administration through the method announced by the organizer.
+Player cameras are **mandatory throughout every official match**. Every player must use the following camera setup for the entire duration of the match:
 
-Players must test webcams before match time and report problems before the match starts. A failure during a match must be reported immediately and may be handled as a technical pause (Section 7). Webcam footage may be recorded and reviewed for competitive-integrity purposes and used as evidence in protests/investigations (Section 22). Footage is used only for broadcast, administration and integrity purposes. By registering, players consent to their webcam feed being shown on broadcast and recorded for these purposes.
+- The camera must be positioned at a **side / rear three-quarter angle**, slightly behind the player.
+- The player must be clearly visible while seated and playing.
+- The camera must show the player's upper body, chair, monitor and gaming setup.
+- The camera must remain stable and provide a clear view throughout the match.
+- The camera must remain ON for the entire duration of the match.
 
-### 29.3 Webcam Non-Compliance
+A front-facing webcam showing only the player's face does **not** meet the required camera positioning.
 
-A player refusing or failing to comply with Section 29.2 may not play in a streamed match; the team may be required to use an eligible substitute. Depending on severity and intent, administration may issue a warning, round loss, map loss, match loss or default loss under Section 25. Repeated or intentional non-compliance, including faking/manipulating the webcam image, is a competitive-integrity violation.
+### 29.3 Camera Failure Procedure, Penalties & Enforcement
 
+If a player's camera is disabled, disconnected, incorrectly positioned or otherwise fails to meet the requirements, the following procedure applies:
+
+1. The team must immediately notify Tournament Administration through the official Discord match channel.
+2. Tournament Administration will issue a **Technical Pause**.
+3. The affected player must troubleshoot and fix the camera issue.
+4. Alternative equipment may be used if necessary, subject to administrator approval.
+5. The match may only resume once Tournament Administration confirms that the camera setup complies with these requirements.
+
+Any player with a disabled, disconnected or incorrectly positioned camera will result in a Technical Pause. Teams must resolve the issue before the match resumes. Repeated violations, unnecessary delays or refusal to comply may result in disciplinary action under Section 25, including a **DEFAULT LOSS**.
+
+These requirements apply to **all teams and all players in every official match, without exception**. Team captains and managers are responsible for ensuring that every player has the correct camera setup before their scheduled match.
 ## 30. Confidentiality
 
 Teams and players may receive confidential information from administration. It must not be shared publicly without authorization. This includes private administrator messages, private protest discussions, Anti-Cheat investigations, internal decisions before publication, and confidential server or tournament information.
