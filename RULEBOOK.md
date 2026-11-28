@@ -187,9 +187,9 @@ The total prize pool is **€1,000**.
 
 | Placement | Prize |
 |---|---:|
-| 1st Place | €500 |
+| 1st Place | €600 |
 | 2nd Place | €300 |
-| 3rd Place | €200 |
+| 3rd Place | €100 |
 | **Total** | **€1,000** |
 
 Payments will be processed after the tournament and after pending disciplinary/protest investigations are resolved. The organizer may request valid payment information from winning teams.
