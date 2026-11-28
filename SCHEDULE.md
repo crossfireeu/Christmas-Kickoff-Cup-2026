@@ -21,11 +21,11 @@ The competition begins at 14:00 CET. The Round of 16 is the opening stage of the
 | Stage | Matches | Teams remaining after stage | Format | Date / Timeslot |
 |---|---:|---:|---|---|
 | Round of 16 | 8 | 8 | BO3 | **5 December 2026 — starts at 14:00 CET** |
-| Quarterfinals | 4 | 4 | BO3 | To be announced |
+| Quarterfinals | 4 | 4 | BO3 | **5 December 2026 — 17:30 CET** |
 | Semifinals | 2 | 2 | BO3 | To be announced |
 | Grand Final | 1 | 1 champion | BO3 | To be announced |
 
-**Important:** 14:00 CET is the confirmed start of the competition. Individual match assignments and start times after the opening match, as well as the dates and times for later stages, will be published by tournament administration when confirmed. No additional timeslots are implied by this schedule.
+**Important:** The Round of 16 begins at 14:00 CET and the Quarterfinals are scheduled for 17:30 CET on 5 December 2026. Individual match assignments and the dates and times for the Semifinals and Grand Final will be published by tournament administration when confirmed.
 
 ## Matchday Requirements
 
