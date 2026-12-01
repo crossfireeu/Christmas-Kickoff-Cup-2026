@@ -22,7 +22,7 @@ The Christmas Kickoff Cup 2026 is an online Counter-Strike 2 tournament organize
 
 The 16-team bracket will be seeded using the following ranking hierarchy:
 
-1. **VRS World Ranking:** Teams with an eligible VRS ranking are seeded first, in ranking order.
+1. **VRS Europe Ranking:** Teams with an eligible VRS ranking are seeded first, in ranking order.
 2. **HLTV World Ranking:** If no participating team has an eligible VRS ranking, the HLTV World Ranking is used to determine seeding.
 3. **ESEA League Season 59 Score:** If no participating team has an eligible VRS or HLTV World Ranking, the ESEA League Season 59 Score is used to determine seeding.
 
