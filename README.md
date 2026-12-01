@@ -30,7 +30,7 @@ Welcome to the official repository for the **Christmas Kickoff Cup 2026**, an on
 
 The tournament bracket will be seeded using the following ranking hierarchy:
 
-1. **VRS World Ranking** — first priority for teams with an eligible VRS ranking.
+1. **VRS Europe Ranking** — first priority for teams with an eligible VRS ranking.
 2. **HLTV World Ranking** — used if no participating team has an eligible VRS ranking.
 3. **ESEA League Season 59 Score** — used if no participating team has an eligible VRS or HLTV World Ranking.
 
