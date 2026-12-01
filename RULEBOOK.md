@@ -18,6 +18,16 @@ The Christmas Kickoff Cup 2026 is an online Counter-Strike 2 tournament organize
 - There are 15 matches in total.
 - Player cameras are mandatory for all players throughout every official match (Section 29.2).
 
+### 1.1 Seeding & Ranking Priority
+
+The 16-team bracket will be seeded using the following ranking hierarchy:
+
+1. **VRS World Ranking:** Teams with an eligible VRS ranking are seeded first, in ranking order.
+2. **HLTV World Ranking:** If no participating team has an eligible VRS ranking, the HLTV World Ranking is used to determine seeding.
+3. **ESEA League Season 59 Score:** If no participating team has an eligible VRS or HLTV World Ranking, the ESEA League Season 59 Score is used to determine seeding.
+
+Tournament Administration will verify the relevant ranking/score data and publish the final seeds and official bracket before the tournament begins. The ranking source used will be applied consistently to all participating teams for the purpose of bracket seeding.
+
 The Grand Final winner is crowned Christmas Kickoff Cup 2026 Champion.
 
 ## 2. Match Platform
@@ -183,14 +193,14 @@ Players, coaches and team representatives may not bet on their own matches, matc
 
 ## 28. Prize Pool
 
-The total prize pool is **€1,000**.
+The total prize pool is **$1,000**.
 
 | Placement | Prize |
 |---|---:|
-| 1st Place | €600 |
-| 2nd Place | €300 |
-| 3rd Place | €100 |
-| **Total** | **€1,000** |
+| 1st Place | $600 |
+| 2nd Place | $300 |
+| 3rd Place | $100 |
+| **Total** | **$1,000** |
 
 Payments will be processed after the tournament and after pending disciplinary/protest investigations are resolved. The organizer may request valid payment information from winning teams.
 
@@ -249,4 +259,4 @@ By registering for the Christmas Kickoff Cup 2026, every team and player confirm
 
 **CROSSFIRE EU TOURNAMENT ADMINISTRATION**  
 Christmas Kickoff Cup 2026 • Counter-Strike 2 Online Tournament  
-16 Teams • Single Elimination • 15 BO3 Matches • Mandatory Webcams on Streamed Matches • €1,000 Prize Pool
+16 Teams • Single Elimination • 15 BO3 Matches • Mandatory Webcams in Every Official Match • $1,000 Prize Pool
