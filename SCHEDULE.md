@@ -20,7 +20,7 @@ The competition begins at 14:00 CET. The Round of 16 is the opening stage of the
 
 The 16-team Single Elimination bracket will be seeded using this order of priority:
 
-1. **VRS World Ranking** — first priority.
+1. **VRS Europe Ranking** — first priority.
 2. **HLTV World Ranking** — used if no participating team has an eligible VRS ranking.
 3. **ESEA League Season 59 Score** — used if no participating team has an eligible VRS or HLTV World Ranking.
 
