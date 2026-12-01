@@ -1,6 +1,6 @@
-# CrossFire EU — Christmas Kickoff Cup 2026
+# CrossFire EU — Christmas Kickoff Cup Europe 2026
 
-Welcome to the official repository for the **Christmas Kickoff Cup 2026**, an online Counter-Strike 2 tournament organized by **CrossFire EU**.
+Welcome to the official repository for the **Christmas Kickoff Cup Europe 2026**, an online Counter-Strike 2 tournament organized by **CrossFire EU**.
 
 ## Tournament Overview
 
