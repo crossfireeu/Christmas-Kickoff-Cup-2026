@@ -1,6 +1,6 @@
-# Christmas Kickoff Cup 2026 — Schedule
+# Christmas Kickoff Cup Europe 2026 — Schedule
 
-This document outlines the tournament structure and confirmed starting times for the CrossFire EU Christmas Kickoff Cup 2026.
+This document outlines the tournament structure and confirmed starting times for the CrossFire EU Christmas Kickoff Cup Europe 2026.
 
 ## Confirmed Tournament Start
 
