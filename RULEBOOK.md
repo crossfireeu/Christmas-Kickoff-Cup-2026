@@ -1,4 +1,4 @@
-# CROSSFIRE EU — Christmas Kickoff Cup 2026
+# CROSSFIRE EU — Christmas Kickoff Cup Europe 2026
 
 **Counter-Strike 2 | 16 Teams | Single Elimination | All Matches BO3**  
 **Mandatory player cameras in all official matches**  
@@ -8,7 +8,7 @@ See [SCHEDULE.md](SCHEDULE.md) for match timeslots and further scheduling update
 
 ## 1. Tournament Format
 
-The Christmas Kickoff Cup 2026 is an online Counter-Strike 2 tournament organized by CrossFire EU, featuring 16 participating teams. The competition begins on **5 December 2026 at 14:00 CET**. The tournament uses a Single Elimination bracket: a team is eliminated after losing a match.
+The Christmas Kickoff Cup Europe 2026 is an online Counter-Strike 2 tournament organized by CrossFire EU, featuring 16 participating teams. The competition begins on **5 December 2026 at 14:00 CET**. The tournament uses a Single Elimination bracket: a team is eliminated after losing a match.
 
 - Round of 16: 8 matches, BO3 (16 teams → 8 teams).
 - Quarterfinals: 4 matches, BO3 (8 teams → 4 teams).
@@ -28,7 +28,7 @@ The 16-team bracket will be seeded using the following ranking hierarchy:
 
 Tournament Administration will verify the relevant ranking/score data and publish the final seeds and official bracket before the tournament begins. The ranking source used will be applied consistently to all participating teams for the purpose of bracket seeding.
 
-The Grand Final winner is crowned Christmas Kickoff Cup 2026 Champion.
+The Grand Final winner is crowned Christmas Kickoff Cup Europe 2026 Champion.
 
 ## 2. Match Platform
 
@@ -253,10 +253,10 @@ CrossFire EU reserves the right to clarify, modify or update these rules when ne
 
 ## 34. Acceptance of the Rulebook
 
-By registering for the Christmas Kickoff Cup 2026, every team and player confirms that they have read, understood and agreed to follow this Rulebook. Participation constitutes acceptance of these rules and the decisions of tournament administration.
+By registering for the Christmas Kickoff Cup Europe 2026, every team and player confirms that they have read, understood and agreed to follow this Rulebook. Participation constitutes acceptance of these rules and the decisions of tournament administration.
 
 ---
 
 **CROSSFIRE EU TOURNAMENT ADMINISTRATION**  
-Christmas Kickoff Cup 2026 • Counter-Strike 2 Online Tournament  
+Christmas Kickoff Cup Europe 2026 • Counter-Strike 2 Online Tournament  
 16 Teams • Single Elimination • 15 BO3 Matches • Mandatory Webcams in Every Official Match • $1,000 Prize Pool
