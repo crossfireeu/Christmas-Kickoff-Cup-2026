@@ -14,17 +14,27 @@ Welcome to the official repository for the **Christmas Kickoff Cup 2026**, an on
 | Match format | All matches BO3 |
 | Total matches | 15 |
 | Platform | FACEIT |
-| Prize pool | €1,000 |
+| Prize pool | $1,000 |
 | Player cameras | Mandatory throughout every official match; side / rear three-quarter positioning required |
 
 ## Prize Distribution
 
 | Placement | Prize |
 |---|---:|
-| 1st | €600 |
-| 2nd | €300 |
-| 3rd | €100 |
-| **Total** | **€1,000** |
+| 1st | $600 |
+| 2nd | $300 |
+| 3rd | $100 |
+| **Total** | **$1,000** |
+
+## Seeding & Ranking Priority
+
+The tournament bracket will be seeded using the following ranking hierarchy:
+
+1. **VRS World Ranking** — first priority for teams with an eligible VRS ranking.
+2. **HLTV World Ranking** — used if no participating team has an eligible VRS ranking.
+3. **ESEA League Season 59 Score** — used if no participating team has an eligible VRS or HLTV World Ranking.
+
+Tournament Administration will verify the applicable ranking data and publish the final seeds and bracket before the tournament begins.
 
 ## Tournament Structure
 
@@ -45,7 +55,7 @@ The event is Single Elimination. A team is eliminated after one match loss. Ever
 - All official matches are played through the designated FACEIT tournament infrastructure.
 - Players must use their registered FACEIT and associated Steam accounts.
 - FACEIT Anti-Cheat must be used whenever required.
-- Webcams are mandatory for every player in any match streamed by the organizer, a team or a player.
+- Player cameras are mandatory for every player throughout every official match, in accordance with the Rulebook.
 - Teams must follow the instructions of tournament administration.
 
 Please read the [Rulebook](RULEBOOK.md) before participating. Registration and participation constitute acceptance of the tournament rules.
