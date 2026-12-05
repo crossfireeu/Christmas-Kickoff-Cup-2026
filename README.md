@@ -33,7 +33,8 @@ The tournament bracket will be seeded using the following ranking hierarchy:
 1. **VRS Europe Ranking** — first priority for teams with an eligible VRS ranking.
 2. **HLTV World Ranking** — used if no participating team has an eligible VRS ranking.
 3. **ESEA League Season 59 Score** — used if no participating team has an eligible VRS or HLTV World Ranking.
-
+4. **Average Team Faceit ELO:** If no participating team has an eligible VRS or HLTV World Ranking or the ESEA League Season 59 Score , the Average Team Faceit Elo is used to determine seeding.
+5. 
 Tournament Administration will verify the applicable ranking data and publish the final seeds and bracket before the tournament begins.
 
 ## Tournament Structure
