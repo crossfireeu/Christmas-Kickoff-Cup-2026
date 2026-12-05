@@ -68,3 +68,8 @@ The standard break between maps in a BO3 series is **10 minutes**. Tournament ad
 Any confirmed match assignments or schedule changes will be published in this file and communicated through official CrossFire EU channels.
 
 For match regulations, consult the [Rulebook](RULEBOOK.md).
+
+## Important to All Teams.
+
+1. Agreement. By reading this Schedule document, all teams agree that Tournament Administration will make the necessary changes to the schedule to accommodate scheduling and sponsorship obligations where applicable.
+2. All Changes will be announced through official CrossFire EU channels such as Discord or our Official Social Media on X(Twitter) at @PLAYCROSSFIREEU
