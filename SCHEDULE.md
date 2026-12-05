@@ -38,6 +38,19 @@ Tournament Administration will verify the applicable ranking data and publish th
 
 **Important:** The Round of 16 begins at 14:00 CET and the Quarterfinals are scheduled for 17:30 CET on 5 December 2026. Both Semifinals and the Grand Final will take place on 6 December 2026, at 12:00 CET, 15:00 CET and 18:30 CET respectively.
 
+Schedule
+
+1. Published times. Match times in the official schedule are the latest times a match will start. All times are CET unless stated otherwise.
+
+2. Earlier starts. Tournament Administration may start any match earlier than its published time because of sponsorship obligations (for example, sponsor segments, broadcast slots or promotional content).
+
+3. Notice. Teams will be notified of an earlier start through the official tournament communication channel at least 30 minutes before the new start time. Teams are responsible for being ready and available on that channel throughout the event.
+
+4. New start time. Once a team has been notified, the new start time replaces the published one for all check-in and lateness rules.
+
+5. Scope. An earlier start applies only to the match concerned. It does not change the order of the bracket, the seeding or the format of any match.
+
+
 ## Matchday Requirements
 
 - Teams must join the official FACEIT match room before their scheduled start time.
