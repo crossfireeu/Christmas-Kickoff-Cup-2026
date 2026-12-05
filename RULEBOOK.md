@@ -25,8 +25,60 @@ The 16-team bracket will be seeded using the following ranking hierarchy:
 1. **VRS Europe Ranking:** Teams with an eligible VRS ranking are seeded first, in ranking order.
 2. **HLTV World Ranking:** If no participating team has an eligible VRS ranking, the HLTV World Ranking is used to determine seeding.
 3. **ESEA League Season 59 Score:** If no participating team has an eligible VRS or HLTV World Ranking, the ESEA League Season 59 Score is used to determine seeding.
+4. **Average Team Faceit ELO:** If no participating team has an eligible VRS or HLTV World Ranking or the ESEA League Season 59 Score , the Average Team Faceit Elo is used to determine seeding.
 
-Tournament Administration will verify the relevant ranking/score data and publish the final seeds and official bracket before the tournament begins. The ranking source used will be applied consistently to all participating teams for the purpose of bracket seeding.
+I added your final table to the rule as an official seeding clause, followed by the Round of 16 pairings it produces.
+
+## Seeding
+
+**1.** Tournament Administration will verify the relevant ranking/score data and publish the final seeds and official bracket before the tournament begins. The ranking source used will be applied consistently to all participating teams for the purpose of bracket seeding.
+
+**2. Seeding criteria.** Teams are seeded from 1 to 16 using the following criteria, in this order of priority:
+- Valve Regional Standings (Europe)
+- HLTV World Ranking
+- ESEA League Season 59 (division, then regular season placement)
+- Average ELO of the team
+
+**3. Teams without a ranking.** A team with a Valve Regional Standings or HLTV ranking is seeded above any team without one. Teams without either are seeded by their ESEA Season 59 result. Teams with no ESEA Season 59 result are seeded below the others, by average ELO.
+
+**4. ESEA ordering.** Teams are ordered first by division (Main, then Intermediate, then Entry) and then by regular season placement. If two teams share the same placement range, the team with the better win-loss record is seeded higher, and average ELO is the final tiebreaker.
+
+**5. Average ELO.** Average ELO is the average of the team's registered players' ELO, as shown on the Faceit platform on the date the data is verified.
+
+**6. Official seeding.**
+
+| Seed | Team | Criterion |
+|---|---|---|
+| 1 | EAC | Valve Regional Standings (Europe) #120 |
+| 2 | Next UP | Valve Regional Standings (Europe) #193 |
+| 3 | JuJiin | ESEA Season 59, Main, 21st |
+| 4 | SANCTUM | ESEA Season 59, Main, 44th |
+| 5 | TMN Esports | ESEA Season 59, Main, 84th |
+| 6 | 95 Vikings | ESEA Season 59, Main, 112th |
+| 7 | Unholy | ESEA Season 59, Main, 134th-153rd (4 W - 6 L) |
+| 8 | Sega-dll | ESEA Season 59, Main, 134th-153rd (0 W - 4 L) |
+| 9 | Bad Beavers | ESEA Season 59, Intermediate, 1st |
+| 10 | EXSAD | ESEA Season 59, Intermediate, 58th |
+| 11 | Prestige Academy | ESEA Season 59, Intermediate, 60th |
+| 12 | ZeroOneClan | ESEA Season 59, Intermediate, 73rd |
+| 13 | EvolupeGG | ESEA Season 59, Entry, 205th |
+| 14 | FlameHard | Average ELO 3,384 |
+| 15 | AXE | Average ELO 3,177 |
+| 16 | ELO Eaters | Average ELO 2,815 |
+
+**7. Round of 16 pairings.** The first round is played as seed n vs seed n+8. The bracket is arranged so that seeds 1 and 2 can only meet in the Grand Final.
+- Round of 16 #1: EAC Europe (1) vs Bad Beavers (9)
+- Round of 16 #2: Sega-dll (8) vs ELO Eaters (16)
+- Round of 16 #3: SANCTUM (4) vs ZeroOneClan (12)
+- Round of 16 #4: TMN Esports (5) vs EvolupeGG (13)
+- Round of 16 #5: JuJiin (3) vs Prestige Academy (11)
+- Round of 16 #6: 95 Vikings (6) vs FlameHard (14)
+- Round of 16 #7: Next UP Europe (2) vs EXSAD (10)
+- Round of 16 #8: Unholy (7) vs AXE (15)
+
+**8. Final decision.** The published seeds and bracket are final.
+
+Your table says TMN Esports, but the schedule workbook says 9INE Academy. Use the same name in both places, since the rule is published.
 
 The Grand Final winner is crowned Christmas Kickoff Cup Europe 2026 Champion.
 
