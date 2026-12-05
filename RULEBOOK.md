@@ -78,7 +78,6 @@ I added your final table to the rule as an official seeding clause, followed by 
 
 **8. Final decision.** The published seeds and bracket are final.
 
-Your table says TMN Esports, but the schedule workbook says 9INE Academy. Use the same name in both places, since the rule is published.
 
 The Grand Final winner is crowned Christmas Kickoff Cup Europe 2026 Champion.
 
